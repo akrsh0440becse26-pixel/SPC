@@ -1,0 +1,21 @@
+#include <stdio.h>
+int main(){
+    char prname[40];
+    int quantity;
+    float price;
+    printf("enter product name=");
+    scanf("%[^\n]s",&prname);
+    printf("enter quantity=");
+    scanf("%d",&quantity);
+    printf("price of item=");
+    scanf("%f",&price);
+    printf("product is %s\n",prname);
+    printf("quan is %d\n",quantity);
+    printf("price is %.2f\n",price);
+    int totalbill=quantity*price;
+    printf("total bill is %d",totalbill);
+    
+    return 0;
+    
+}
+    

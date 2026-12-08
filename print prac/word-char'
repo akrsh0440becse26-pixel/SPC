@@ -1,0 +1,6 @@
+#include <stdio.h>
+int main(){
+    char achar[]="hello world";
+    printf("%s", achar);
+    return 0;
+}

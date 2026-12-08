@@ -1,0 +1,17 @@
+#include <stdio.h>
+int main(){
+    int eng;
+    int maths;
+    int cse;
+    printf("enter eng mrks");
+    scanf("%d",&eng);
+     printf("enter maths mrks");
+    scanf("%d",&maths);
+     printf("enter cse mrks");
+    scanf("%d",&cse);
+    int sum=eng+maths+cse;
+    printf("total is %d\n",sum);
+    float avg=sum/3;
+    printf("avg is %.2f",avg);
+    return 0;
+}
