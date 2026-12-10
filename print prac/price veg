@@ -1,7 +1,0 @@
-#include <stdio.h>
-int main(){
-    int prowgt =100;
-    float proprice=40.5;
-    printf("the price of %d kilo veg is %.2f",prowgt,proprice);
-    return 0;
-}    

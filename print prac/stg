@@ -1,5 +1,0 @@
-#include <stdio.h>
-int main(){
-    printf("the price of %d kilo veg is %d",3,40);
-    return=0;
-}    
