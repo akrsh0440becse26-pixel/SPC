@@ -1,0 +1,16 @@
+#include <stdio.h>
+int main(){
+    char Name[25];
+    int age;
+    float percentage;
+    printf("enter your name=");
+    scanf("%[^\n]s",&Name);
+    printf("enter your age=");
+    scanf("%d",&age);
+    printf("enter your percentage=");
+    scanf("%f",&percentage);
+    printf("Student name is %s\n",Name);
+    printf("age is %d\n",age);
+    printf("prt is %.2f",percentage);
+    return 0;
+}

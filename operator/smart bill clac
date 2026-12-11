@@ -1,0 +1,22 @@
+#include<stdio.h>
+int main(){
+    int unit_consumed,bill_amount,surcharge;
+    printf("Enter the unit consumed: ");
+    scanf("%d", &unit_consumed);
+    printf(" Total Unit Consumed By You: %d\n", unit_consumed);
+    bill_amount=(unit_consumed<=100)?unit_consumed*2:
+    //
+    (unit_consumed<=300)?100*2+(unit_consumed-100)*3:
+
+    //
+    (unit_consumed<=600)?100*2+200*3+(unit_consumed-300)*5:
+    (100*2+200*3+300*5+(unit_consumed-600)*8);
+    surcharge=(bill_amount>2000)?bill_amount*0.10:0;
+
+
+    printf("Your electricity bill is: %d\n", bill_amount);
+    printf("Surcharge: %d\n", surcharge);
+    printf("Total Bill Amount: %d\n", bill_amount+surcharge);
+    return 0;
+
+}
